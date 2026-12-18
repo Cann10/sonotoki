@@ -2,3 +2,4 @@
 *.png binary
 *.jpg binary
 *.svg text
+ios/** linguist-detectable=false

@@ -6,6 +6,8 @@ ReactとTypeScriptで、メモの入力から状況に応じた表示、完了�
 
 Web版: https://sonotoki-seven.vercel.app
 
+![そのとき Web版の画面](docs/images/sonotoki-web.jpg)
+
 **開発状況:** Webプロトタイプとして開発終了。SwiftUI版は検討・試作後に開発を中止しています。
 
 ## 試せること
